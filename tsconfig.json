@@ -20,6 +20,7 @@
     "paths": {
       "@/*": ["./*"]
     }
+    
   },
   "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", "components/Avatar.jsx", "components/Timeline.jsx"],
   "exclude": ["node_modules"]
